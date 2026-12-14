@@ -15,7 +15,7 @@ npm run typecheck
 ## Déployer (Vercel)
 
 1. Importer le dépôt sur Vercel (preset Next.js, aucune configuration requise).
-2. Définir la variable `NEXT_PUBLIC_SITE_URL` avec l'URL finale (ex. `https://didi-b.vercel.app`) : elle sert aux balises canoniques, à l'Open Graph, au sitemap et à robots.txt.
+2. Définir la variable `NEXT_PUBLIC_SITE_URL` avec l'URL finale (actuellement `https://bayo-conspiration.vercel.app`, valeur par défaut si la variable est absente) : elle sert aux balises canoniques, à l'Open Graph, au sitemap et à robots.txt.
 
 Le site étant exporté en statique (`out/`), il peut aussi être hébergé sur n'importe quel serveur de fichiers.
 

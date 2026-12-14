@@ -74,7 +74,7 @@ export const site = {
   shortName: "Didi B",
   description:
     "Une expérience éditoriale consacrée à Didi B : son parcours, de Kiff No Beat à SHOGUN IN LAGOS, sa discographie, ses scènes et ses distinctions.",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://didi-b-experience.vercel.app",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://bayo-conspiration.vercel.app",
   disclaimer:
     "Site non officiel · Projet éditorial. Les marques, pochettes et clips appartiennent à leurs ayants droit.",
   lastUpdate: "2026-12-14",
